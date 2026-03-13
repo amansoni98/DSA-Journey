@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int hcf(int n1 , int n2){
+    int hcf = 0 ;
+    for(int i = 1 ; i<min(n1,n2);i++){
+        if(n1%i==0 && n2%i == 0){
+            hcf = i;
+        }
+    }
+    return hcf;
+}
+int main (){
+    int n1 = 9;
+    int n2 = 12;
+    cout<<hcf(n1,n2)<<endl;
+}
